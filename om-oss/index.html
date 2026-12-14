@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="no" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Oss | Øyvinds Vedlikeholdsservice AS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800&amp;display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body>
+    <div class="bg-white">
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white transform translate-x-full transition-transform duration-300 md:hidden">
+        <div class="flex flex-col h-full p-6">
+            <div class="flex justify-between items-center mb-12">
+                <a href="https://www.oyvindsvedlikeholdsservice.no/" class="flex items-center space-x-2">
+                    <i class="bi bi-hammer text-2xl text-blue-600"></i>
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-bold text-lg tracking-tight text-blue-800 uppercase">Øyvinds</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Vedlikeholdsservice A/S</span>
+                    </div>
+                </a>
+                <button id="close-menu" class="text-3xl text-slate-900">
+                    <i class="bi bi-x"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col space-y-6 text-xl font-semibold text-slate-900">
+                <a href="https://www.oyvindsvedlikeholdsservice.no/om-oss" class="mobile-link py-2 border-b border-slate-100">Om oss</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/tjenester" class="mobile-link py-2 border-b border-slate-100">Tjenester</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/vare-prosjekter" class="mobile-link py-2 border-b border-slate-100">Prosjekter</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/kontakt-oss" class="py-4 blue-gradient text-white rounded-2xl text-center shadow-lg mt-4">Kontakt oss</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- HEADER VERBATIM -->
+    <header class="fixed top-0 w-full z-50 glass-nav">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="https://www.oyvindsvedlikeholdsservice.no/" class="flex items-center space-x-2 hover:opacity-80 transition-opacity">
+                <div class="w-12 h-12 flex items-center justify-center">
+                    <!-- Simplified representation of the logo components -->
+                    <i class="bi bi-hammer text-2xl text-blue-600"></i>
+                </div>
+                <div class="flex flex-col leading-tight">
+                    <span class="font-bold text-lg tracking-tight text-blue-800 uppercase">Øyvinds</span>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Vedlikeholdsservice A/S</span>
+                </div>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="https://www.oyvindsvedlikeholdsservice.no/om-oss" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Om oss</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/tjenester" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Tjenester</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/vare-prosjekter" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Prosjekter</a>
+                <a href="https://www.oyvindsvedlikeholdsservice.no/kontakt-oss" class="px-5 py-2.5 blue-gradient text-white rounded-full text-sm font-semibold hover:shadow-lg transition-all">Kontakt oss</a>
+            </div>
+
+            <button id="open-menu" class="md:hidden text-2xl text-slate-900">
+                <i class="bi bi-list"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section: Hero -->
+        <section class="pt-32 pb-16 md:pb-24 bg-slate-50 border-b border-slate-100">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <span class="text-blue-600 font-semibold tracking-wider uppercase text-sm mb-4 block">Hvem vi er</span>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-6 md:mb-8 text-gradient">Om Øyvinds Vedlikeholdsservice AS</h1>
+                    <h2 class="text-xl md:text-3xl font-bold text-slate-800 mb-6">Kvalitet og pålitelighet – din lokale partner for innvendig og utvendig oppussing</h2>
+                    <p class="text-base md:text-lg text-slate-600 leading-relaxed mb-0 font-medium">
+                        Hos Øyvinds Vedlikeholdsservice AS står fagkunnskap og tett oppfølging i sentrum. Vi hjelper deg med alt fra små reparasjoner til større rehabiliteringsprosjekter, både innendørs og utendørs – alltid med øye for detaljer, gode materialvalg og skreddersydde løsninger.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Company History -->
+        <section id="historie" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl relative z-10">
+                            <img src="assets/images/1782147226598_486464404_1181054710031892_12416082831339129_n.jpg" class="w-full object-cover" alt="Vårt team i arbeid" style="">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 w-64 h-64 blue-gradient rounded-3xl -z-10 opacity-10"></div>
+                    </div>
+                    <div class="space-y-6">
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Vår Reise fra Stokke</h2>
+                        <p class="text-slate-600 leading-relaxed">
+                            Det startet som et lite enkeltmannsforetak med en verktøykasse og en lidenskap for å fikse ting riktig. Øyvind så et behov for en vedlikeholdstjeneste som prioriterte kommunikasjon og ryddighet like høyt som selve håndverket.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            Gjennom årene har vi vokst fra å være en lokal altmuligmann til å bli en totalleverandør av vedlikeholdstjenester for både private hjem og næringseiendom. I 2022 tok vi steget og ble Øyvinds Vedlikeholdsservice AS, en milepæl som reflekterer vår profesjonalitet og vekstambisjoner.
+                        </p>
+                        <div class="flex items-center space-x-4 pt-4">
+                            <div class="flex -space-x-2">
+                                <div class="w-12 h-12 rounded-full border-4 border-white bg-blue-100 flex items-center justify-center text-blue-600">
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                            <span class="text-sm font-semibold text-slate-900">Over 500 vellykkede prosjekter i Vestfold-regionen.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Core Values -->
+        <section class="py-16 md:py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-4 text-slate-900">Verdier vi bygger på</h2>
+                    <p class="text-slate-500">Grunnpilarene i vår daglige drift og kundehåndtering.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                    <div class="bg-white p-8 md:p-12 rounded-3xl border border-slate-100 card-hover">
+                        <div class="w-16 h-16 blue-gradient rounded-2xl flex items-center justify-center mb-6 md:mb-8 shadow-lg shadow-blue-200">
+                            <i class="bi bi-award text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold mb-4 text-slate-900">Kvalitet</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Vi går aldri på kompromiss med resultatene. Hos oss får du fagmessig utført håndverk, nøye valg av materialer og gjennomføring etter beste praksis. Vårt mål er at du som kunde blir 100 % fornøyd med jobben vi gjør.
+                        </p>
+                    </div>
+                    <div class="bg-white p-8 md:p-12 rounded-3xl border border-slate-100 card-hover">
+                        <div class="w-16 h-16 bg-blue-50 border-2 border-blue-600 rounded-2xl flex items-center justify-center mb-6 md:mb-8">
+                            <i class="bi bi-chat-dots text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold mb-4 text-slate-900">God service</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Vi tror på ærlig, tydelig og åpen kommunikasjon, fra første kontakt til ferdig prosjekt. Våre kunder skal føle seg godt ivaretatt – gjennom hele prosessen.
+                        </p>
+                    </div>
+                    <div class="bg-white p-8 md:p-12 rounded-3xl border border-slate-100 card-hover">
+                        <div class="w-16 h-16 blue-gradient rounded-2xl flex items-center justify-center mb-6 md:mb-8 shadow-lg shadow-blue-200">
+                            <i class="bi bi-people text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold mb-4 text-slate-900">Fornøyde kunder</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Mange av våre oppdrag kommer gjennom anbefalinger fra tidligere kunder. Dette tar vi som et stort kompliment, og som et tegn på at vi leverer på våre løfter.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Slik jobber vi -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="bg-blue-600 rounded-3xl md:rounded-[3rem] px-6 py-12 md:p-20 text-white shadow-2xl relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Slik jobber vi</h2>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                            <div class="flex flex-col items-center text-center space-y-4">
+                                <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
+                                    <i class="bi bi-search text-2xl"></i>
+                                </div>
+                                <p class="font-semibold">Vi kommer gjerne på gratis befaring og gir uforpliktende tilbud.</p>
+                            </div>
+                            <div class="flex flex-col items-center text-center space-y-4">
+                                <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
+                                    <i class="bi bi-file-earmark-check text-2xl"></i>
+                                </div>
+                                <p class="font-semibold">Alltid faste avtaler, tydelige priser og ingen skjulte tillegg.</p>
+                            </div>
+                            <div class="flex flex-col items-center text-center space-y-4">
+                                <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
+                                    <i class="bi bi-shield-check text-2xl"></i>
+                                </div>
+                                <p class="font-semibold">Trygg gjennomføring fra start til slutt, med tett dialog og høy grad av service.</p>
+                            </div>
+                            <div class="flex flex-col items-center text-center space-y-4">
+                                <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
+                                    <i class="bi bi-stars text-2xl"></i>
+                                </div>
+                                <p class="font-semibold">Vi rydder alltid opp etter oss!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <p class="text-xl font-semibold text-slate-800 italic">"Fagmessig utført arbeid – til riktig tid og kvalitet – gir fornøyde kunder."</p>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- Section: Team -->
+        <section class="py-16 md:py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto mb-12 md:mb-16">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-4">Vårt team</h2>
+                    <p class="text-slate-600 leading-relaxed">Øyvinds Vedlikeholdsservice AS ledes av Lars Jensen, som sammen med sitt team har den faglige tyngden, erfaringen og entusiasmen som kreves for å levere resultater du kan være trygg på. Vi betjener kunder over hele regionen.</p>
+                </div>
+                
+                <div class="max-w-md mx-auto">
+                    <!-- Team Member 1 -->
+                    <div class="group bg-white p-8 rounded-3xl shadow-lg border border-slate-100">
+                        <div class="relative overflow-hidden rounded-2xl mb-6 aspect-square">
+                            <img src="assets/images/1782147533601_skjermbilde_2026-06-22_185831.png" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Lars Jensen" style="">
+                        </div>
+                        <h4 class="text-2xl font-bold text-slate-900">Lars Jensen</h4>
+                        <p class="text-blue-600 font-semibold mb-4">Daglig leder</p>
+                        <div class="space-y-2 text-slate-600 border-t pt-4">
+                            <a href="tel:+4747367603" class="flex items-center gap-2 hover:text-blue-600 transition-colors"><i class="bi bi-telephone text-blue-600"></i> 473 67 603</a>
+                            <a href="mailto:lars@vedlikeholdsservice.com" class="flex items-center gap-2 hover:text-blue-600 transition-colors"><i class="bi bi-envelope text-blue-600"></i> lars@vedlikeholdsservice.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: CTA -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="blue-gradient rounded-3xl md:rounded-[3rem] px-6 py-12 md:p-20 text-center text-white relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-full opacity-10">
+                        <i class="bi bi-hammer absolute -top-10 -left-10 text-[15rem] rotate-12"></i>
+                    </div>
+                    <div class="relative z-10 max-w-3xl mx-auto">
+                        <h2 class="text-3xl md:text-5xl font-extrabold mb-8 leading-tight">Ønsker du å vite mer, eller vurderer du et prosjekt?</h2>
+                        <p class="text-lg text-blue-100 mb-10 opacity-90">Ta kontakt i dag for en uforpliktende prat eller et tilbud!</p>
+                        <div class="flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="https://www.oyvindsvedlikeholdsservice.no/kontakt-oss" class="px-10 py-4 bg-white text-blue-600 rounded-full font-bold text-lg hover:shadow-2xl transition-all">
+                                <i class="bi bi-envelope mr-2"></i> Kontakt oss
+                            </a>
+                            <a href="tel:+4747367603" class="px-10 py-4 border-2 border-white/30 text-white rounded-full font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+                                <i class="bi bi-telephone"></i> Ring +47 473 67 603
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER VERBATIM -->
+    <footer id="kontakt" class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div>
+                    <a href="https://www.oyvindsvedlikeholdsservice.no/" class="flex items-center space-x-2 mb-6 hover:opacity-80 transition-opacity">
+                        <div class="flex flex-col leading-tight">
+                            <span class="font-bold text-xl tracking-tight text-white uppercase">Øyvinds</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Vedlikeholdsservice A/S</span>
+                        </div>
+                    </a>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Seriøs håndverker som gjør jobben riktig – første gang. Vi leverer trygghet og kvalitet i hvert prosjekt.
+                    </p>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Navigasjon</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="https://www.oyvindsvedlikeholdsservice.no/om-oss" class="hover:text-blue-400 transition-colors">Om oss</a></li>
+                        <li><a href="https://www.oyvindsvedlikeholdsservice.no/tjenester" class="hover:text-blue-400 transition-colors">Tjenester</a></li>
+                        <li><a href="https://www.oyvindsvedlikeholdsservice.no/vare-prosjekter" class="hover:text-blue-400 transition-colors">Prosjekter</a></li>
+                        <li><a href="https://www.oyvindsvedlikeholdsservice.no/vilkar-og-personvern" class="hover:text-blue-400 transition-colors">Vilkår og Personvern</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Kontakt oss</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-center space-x-3">
+                            <i class="bi bi-telephone text-blue-400"></i>
+                            <a href="tel:+4747367603" class="hover:text-blue-400 transition-colors">+47 473 67 603</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="bi bi-envelope text-blue-400"></i>
+                            <a href="mailto:lars@vedlikeholdsservice.com" class="hover:text-blue-400 transition-colors">lars@vedlikeholdsservice.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Opening Hours -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Informasjon</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><span class="block text-white">Åpningstider:</span> Man-Fre: 07:30-18:00</li>
+                        <li><span class="block text-white">Organisasjonsnr:</span> 998 275 083</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm gap-4">
+                <p class="">Opphavsrett © 2026. Alle rettigheter forbeholdt Øyvinds Vedlikeholdsservice AS.</p>
+                <p>Utviklet av <a href="https://vikingnet.no" target="_blank" class="text-slate-400 hover:text-white">Vikingnet.no</a></p>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const openBtn = document.getElementById('open-menu');
+            const closeBtn = document.getElementById('close-menu');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                mobileMenu.classList.toggle('translate-x-full');
+            }
+
+            if(openBtn) openBtn.addEventListener('click', toggleMenu);
+            if(closeBtn) closeBtn.addEventListener('click', toggleMenu);
+            
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', toggleMenu);
+            });
+        });
+    </script>
+</body></html>
