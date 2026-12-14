@@ -10,4 +10,4 @@ Sider:
 - `/kontakt-oss/`
 - `/vilkar-og-personvern/`
 
-Kopien er uendret fra eksporten. Interne menylenker i HTML-en peker fortsatt til `https://www.oyvindsvedlikeholdsservice.no/...`, slik de gjør i den opprinnelige koden.
+Etter eksporten er det lagt inn et cookie-samtykkebanner på alle sider, med samme tekst og oppførsel som live-siden (Accept/Decline lagrer valget i localStorage-nøkkelen `gdpr-accepted`), og Aminos-chatboten er lagt inn med `<script async src="https://platform.aminos.ai/w/chat_plugin.js" data-bot-id="6469"></script>`. Ellers er koden som eksportert. Interne menylenker i HTML-en peker fortsatt til `https://www.oyvindsvedlikeholdsservice.no/...`, slik de gjør i den opprinnelige koden.
